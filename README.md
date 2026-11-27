@@ -5,7 +5,7 @@
 
 ## Орчны мэдээлэл
 
-Эхний хэмжилтийг төслийн эх кодод хүрэлгүй, өгөгдсөн сул тестийн багцаар хийв. Орчны тушаалын гаралт:
+Эхний хэмжилтийг төслийн эх кодод хүрэлгүй, өгөгдсөн сул тестийн багцаар хийв. `java` нь PATH-аас Temurin 17.0.20.1-ийг, `mvn` нь `JAVA_HOME`-аас Temurin 21.0.5-ийг ажиллуулж байна. `pom.xml`-ийн `maven.compiler.release` 17 тул Maven 21-ээр ажиллуулсан ч төслийн bytecode Java 17-д зориулагдана. Орчны тушаалын гаралт:
 
 ```text
 $ java -version
@@ -29,20 +29,20 @@ JaCoCo 25/25 мөр буюу 100%, 38/41 салаа буюу 92.7% хамрал�
 
 ## A Хэсэг амьд мутантуудын ангилал
 
-Эхний PIT тайланд 46 мутант `SURVIVED`, 17 мутант `KILLED` гарсан. Доорх мөрийн дугаар, тоонууд PIT-ийн эхний тайлангийн кодуудыг заана. Бүх `SURVIVED` мутантыг тест дутуу гэж үзсэнээс `ScholarshipCalculator.java`-ийн 36-р мөрийн switch default-ийн байр солигдсон ганц мутант equivalent байна.
+Эхний PIT тайланд 46 мутант `SURVIVED`, 17 мутант `KILLED` гарсан. Доорх мөрийн дугаар, тоонууд PIT-ийн эхний тайлангийн кодуудыг заана. 46 амьд мутант бүгд тестийн дутагдал байв; equivalent мутант гэж ангилсан зүйл үлдээгүй.
 
 | Мөр | Амьд мутантын төрөл, тоо | Ангилал | Арга хэмжээ |
 |---:|---|---|---|
 | 20 | `changed conditional boundary` ×2 | Тест дутуу | Онооны 0 болон 100 заагийг шалгах |
 | 23–27 | `changed conditional boundary` ×4; `removed conditional` ×8; `replaced return value` ×5 | Тест дутуу | A/B/C/D/F хариу болон 90/80/70/60 заагийг яг утгаар шалгах |
-| 36 | `Changed switch default to be first case` ×1 | Equivalent | `default`-ийн байр өөрчлөгдсөн ч switch-ийн утга өөрчлөгдөхгүй, default нь зөвхөн таарах case байхгүй үед ажиллана |
+| 36 | `Changed switch default to be first case` ×1 | Тест дутуу | F дүнтэй оноо агуулсан GPA тест нэмэх |
 | 38, 40 | `Replaced double addition with subtraction` ×2 | Тест дутуу | GPA дундажийг яг утгаар шалгах |
 | 44 | `replaced double return with 0.0d` ×1 | Тест дутуу | GPA-ийн үр дүнг яг утгаар шалгах |
 | 48 | `changed conditional boundary` ×2; `removed conditional` ×1 | Тест дутуу | GPA-ийн 0 ба 4 хязгаарыг шалгах |
 | 51 | `removed conditional - replaced equality check` ×2 | Тест дутуу | Сахилгын зөрчлийн нөхцөлийг яг 0 тэтгэлэг гэдгээр батлах |
 | 52–54 | `changed conditional boundary` ×5; `removed conditional` ×10; `replaced int return` ×3 | Тест дутуу | 3.8/15, 3.4/12, 3.0 босго болон үр дүнг тус бүр шалгах |
 
-`changed conditional boundary` мутантууд босгын яг утгуудыг шалгах тест байгаагүйг, `removed conditional` болон `replaced return value` мутантууд сул assertion-ууд бодит буруу үр дүнг барихгүйг харуулав. 36-р мөрийн мутант л зан төлөвийн өөрчлөлтгүй тул equivalent гэж ангилсан.
+`changed conditional boundary` мутантууд босгын яг утгуудыг шалгах тест байгаагүйг, `removed conditional` болон `replaced return value` мутантууд сул assertion-ууд бодит буруу үр дүнг барихгүйг харуулав. 36-р мөрийн мутант эхэндээ амьд үлдсэн боловч B2-д F оноотой хичээлийг GPA массивт оруулахад устсан: мутант F-г 4 оноо гэж тооцон GPA-г 2.8 болгох бөгөөд тест 2.0-г хүлээдэг (`results/pit-B2.txt` дахь `SwitchMutator` 1/1 устсан).
 
 ## B1 Яг утгыг шалгах assertion
 

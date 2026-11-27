@@ -21,7 +21,7 @@ class ScholarshipCalculatorTest {
     // ---- letterGrade: үр дүн бүрийг яг утгаар нь батална ----
 
     @Test
-    void letterGrade_returnsSomethingForAllRanges() {
+    void letterGrade_returnsExpectedGradeForEachRange() {
         assertEquals("A", calc.letterGrade(95));
         assertEquals("B", calc.letterGrade(85));
         assertEquals("C", calc.letterGrade(75));
@@ -52,7 +52,7 @@ class ScholarshipCalculatorTest {
     // ---- gpa: дундаж утгыг яг шалгана ----
 
     @Test
-    void gpa_isAlwaysInRange() {
+    void gpa_returnsExpectedAverageForAllGradeLetters() {
         assertEquals(3.5, calc.gpa(new double[]{95, 85}));
         assertEquals(1.5, calc.gpa(new double[]{75, 65}));
         assertEquals(0.0, calc.gpa(new double[]{40}));
@@ -68,7 +68,7 @@ class ScholarshipCalculatorTest {
     // ---- scholarship: дүрэм бүрийн буцаах утгыг яг шалгана ----
 
     @Test
-    void scholarship_isAlwaysValidPercent() {
+    void scholarship_returnsExpectedAwardForEachRule() {
         assertEquals(100, calc.scholarship(3.9, 16, false));
         assertEquals(70, calc.scholarship(3.5, 13, false));
         assertEquals(50, calc.scholarship(3.1, 5, false));

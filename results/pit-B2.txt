@@ -69,13 +69,13 @@
 [INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.10.2 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
 [INFO] Mutating from C:\Mathematic\Gamshig\Semister4\Programm_turshilt\Lab11_Mutation_testing\target\classes
 [INFO] Replacing properties in argLine -javaagent:C:\\Users\\HP\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Mathematic\\Gamshig\\Semister4\\Programm_turshilt\\Lab11_Mutation_testing\\target\\jacoco.exec
-12:51:59?PM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
-12:51:59?PM PIT >> INFO : Created 1 mutation test units in pre scan
-12:52:00?PM PIT >> INFO : Sending 2 test classes to minion
-12:52:00?PM PIT >> INFO : Sent tests to minion
-12:52:01?PM PIT >> INFO : Calculated coverage in 1 seconds.
-12:52:01?PM PIT >> INFO : Created 1 mutation test units
-12:52:04?PM PIT >> INFO : Completed in 4 seconds
+1:22:42?PM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+1:22:42?PM PIT >> INFO : Created 1 mutation test units in pre scan
+1:22:42?PM PIT >> INFO : Sending 2 test classes to minion
+1:22:42?PM PIT >> INFO : Sent tests to minion
+1:22:43?PM PIT >> INFO : Calculated coverage in 1 seconds.
+1:22:43?PM PIT >> INFO : Created 1 mutation test units
+1:22:46?PM PIT >> INFO : Completed in 4 seconds
 /-\|/-\|/================================================================================
 - Mutators
 ================================================================================
@@ -155,6 +155,6 @@ Enhanced functionality available at https://www.arcmutate.com/
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  9.528 s
-[INFO] Finished at: 2026-11-27T12:52:04+08:00
+[INFO] Total time:  8.783 s
+[INFO] Finished at: 2026-11-27T13:22:46+08:00
 [INFO] ------------------------------------------------------------------------
