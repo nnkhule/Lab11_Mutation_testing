@@ -1,0 +1,46 @@
+20	changed conditional boundary
+20	changed conditional boundary
+23	replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+23	changed conditional boundary
+23	removed conditional - replaced comparison check with true
+23	removed conditional - replaced comparison check with false
+24	removed conditional - replaced comparison check with true
+24	changed conditional boundary
+24	removed conditional - replaced comparison check with false
+24	replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+25	removed conditional - replaced comparison check with true
+25	removed conditional - replaced comparison check with false
+25	replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+25	changed conditional boundary
+26	removed conditional - replaced comparison check with false
+26	replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+26	removed conditional - replaced comparison check with true
+26	changed conditional boundary
+27	replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+36	Changed switch default to be first case
+38	Replaced double addition with subtraction
+40	Replaced double addition with subtraction
+44	replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa
+48	changed conditional boundary
+48	changed conditional boundary
+48	removed conditional - replaced comparison check with true
+51	removed conditional - replaced equality check with false
+51	removed conditional - replaced equality check with true
+52	replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+52	removed conditional - replaced comparison check with true
+52	removed conditional - replaced comparison check with false
+52	changed conditional boundary
+52	removed conditional - replaced comparison check with false
+52	changed conditional boundary
+52	removed conditional - replaced comparison check with true
+53	removed conditional - replaced comparison check with false
+53	changed conditional boundary
+53	replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+53	removed conditional - replaced comparison check with true
+53	removed conditional - replaced comparison check with true
+53	changed conditional boundary
+53	removed conditional - replaced comparison check with false
+54	replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+54	changed conditional boundary
+54	removed conditional - replaced comparison check with true
+54	removed conditional - replaced comparison check with false
